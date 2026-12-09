@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智能任务管理系统</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>智能任务管理系统</h1>
+      <p class="subtitle">添加任务、设置优先级、跟踪完成状态</p>
+    </header>
+
+    <section class="add-bar">
+      <input type="text" id="task-title" placeholder="输入任务内容…" maxlength="120" />
+      <select id="task-priority">
+        <option value="高">高优先级</option>
+        <option value="中" selected>中优先级</option>
+        <option value="低">低优先级</option>
+      </select>
+      <button id="add-btn" class="btn primary">添加任务</button>
+    </section>
+
+    <section class="filter-bar">
+      <span class="filter-label">按优先级筛选：</span>
+      <button class="filter-btn active" data-filter="全部">全部</button>
+      <button class="filter-btn" data-filter="高">高</button>
+      <button class="filter-btn" data-filter="中">中</button>
+      <button class="filter-btn" data-filter="低">低</button>
+    </section>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-tip" class="empty-tip" hidden>暂无任务，添加一条吧～</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
